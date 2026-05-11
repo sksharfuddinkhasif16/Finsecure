@@ -1,0 +1,4 @@
+# FinSecure Frontend
+node_modules/
+build/
+.env.local
